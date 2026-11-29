@@ -108,3 +108,19 @@ This script trains the VGG16 model using the training dataset and saves the resu
 models/brain_tumor_vgg16.pth
 ```
 Note: Training is optional if you have already downloaded the supplied trained checkpoint.
+
+## 5. Model Evaluation Results
+
+The final trained model achieved the following results on the 394-image testing dataset:
+
+|Metric|Result|
+| --- | --- |
+|Test accuracy|80.20%|
+|Macro precision|0.87|
+|Macro recall|0.80|
+|Macro F1-score|0.78|
+|Weighted F1-score|0.77|
+
+The model's classification performance varies across the four categories. In particular, the glioma class has a recall of 0.32, indicating that some glioma images e incorrectly classified as other categories.
+
+Therefore, overall accuracy alone does not fully represent the model's performance.
