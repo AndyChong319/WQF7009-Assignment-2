@@ -124,3 +124,15 @@ The final trained model achieved the following results on the 394-image testing 
 The model's classification performance varies across the four categories. In particular, the glioma class has a recall of 0.32, indicating that some glioma images e incorrectly classified as other categories.
 
 Therefore, overall accuracy alone does not fully represent the model's performance.
+
+## 6. Sample Result
+Case A - Image ID 21
+<img width="5070" height="1719" alt="xai_comparison_image_21" src="https://github.com/user-attachments/assets/877aca28-ac34-400e-9f7e-0dffbf04cb88" />
+
+Case B - Image ID 14
+<img width="5070" height="1719" alt="xai_comparison_image_14" src="https://github.com/user-attachments/assets/47f36375-7cc2-4a6a-b732-5b7501d71720" />
+
+Case C - Image ID 255
+<img width="5070" height="1710" alt="xai_comparison_image_255" src="https://github.com/user-attachments/assets/2c1b7118-40c3-4ef1-9022-83f21b4dfeb9" />
+
+
