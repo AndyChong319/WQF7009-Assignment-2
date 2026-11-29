@@ -7,13 +7,13 @@ This project implements a brain MRI classification model using a fine-tuned VGG1
 
 The model classifies brain MRI images into four categories:
 
-Glioma tumour
+    1. Glioma tumour
 
-Meningioma tumour
+    2. Meningioma tumour
 
-No tumour
+    3. No tumour
 
-Pituitary tumour
+    4. Pituitary tumour
 
 In addition to classification, this project applies two Explainable AI (XAI) methods to understand the image regions influencing the model's predictions:
 
@@ -34,6 +34,8 @@ Original source:
 https://github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet
 
 After downloading, extract the dataset into the following directory structure:
+
+```
 data/
 └── brain_mri/
     ├── Training/
@@ -47,6 +49,7 @@ data/
         ├── meningioma_tumor/
         ├── no_tumor/
         └── pituitary_tumor/
+```
 
 ## 3. Trained Model
 The trained model checkpoint is not included directly in this repository because of its large file size.
@@ -61,9 +64,10 @@ The downloaded file should retain the following filename:
 brain_tumor_vgg16.pth
 
 Place the file inside the models/ directory:
-
+```
 models/
 └── brain_tumor_vgg16.pth
+```
 
 The evaluation script loads this saved checkpoint directly. Therefore, it is not necessary to retrain the model before performing evaluation and XAI visualisation.
 
@@ -74,33 +78,33 @@ Step 1: Download the dataset
 Download and extract the dataset from the Google Drive link provided in Section 3.
 
 Ensure that the Training and Testing directories are placed under:
-
+```
 data/brain_mri/
-
+```
 Step 2: Download the trained model
 
 Download brain_tumor_vgg16.pth from the Google Drive link provided in Section 4.
 
 Place it inside:
-
+```
 models/
-
+```
 Step 3: Evaluate the model and generate XAI visualisations
 
 Run:
-
+```
 python 02_evaluate_xai.py
-
+```
 This script loads the saved VGG16 checkpoint and evaluates the model using the testing dataset. It also generates LRP and Grad-CAM explanations for selected MRI images.
 
 Step 4: Train the model (optional)
 
 If you wish to train the model again, run:
-
+```
 python 01_train_vgg16.py
-
+```
 This script trains the VGG16 model using the training dataset and saves the resulting checkpoint to:
-
+```
 models/brain_tumor_vgg16.pth
-
+```
 Note: Training is optional if you have already downloaded the supplied trained checkpoint.
