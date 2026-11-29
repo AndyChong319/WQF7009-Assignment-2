@@ -1,4 +1,4 @@
-Trained Model Checkpoint
+# Trained Model Checkpoint
 
 The trained VGG16 model checkpoint is not included in this repository because of its large file size.
 
